@@ -1,0 +1,37 @@
+Return-Path: <ayse.yilmaz@ornek-sirket.com.tr>
+Received: from mail.ornek-sirket.com.tr (mail.ornek-sirket.com.tr
+ [203.0.113.10]) by mx.ornek.com.tr; Fri, 11 Dec 2026 20:29:19 +0300
+Authentication-Results: mx.ornek.com.tr; spf=pass
+ smtp.mailfrom=ornek-sirket.com.tr; dkim=pass header.d=ornek-sirket.com.tr;
+ dmarc=pass header.from=ornek-sirket.com.tr
+DKIM-Signature: v=1; a=rsa-sha256; d=ornek-sirket.com.tr; s=mail;
+ h=from:to:subject; bh=abc=; b=xyz=
+From: =?utf-8?q?Ay=C5=9Fe_Y=C4=B1lmaz?= <ayse.yilmaz@ornek-sirket.com.tr>
+To: ekip@ornek-sirket.com.tr
+Subject: =?utf-8?q?Per=C5=9Fembe_toplant=C4=B1s=C4=B1_g=C3=BCndemi?=
+Date: Fri, 11 Dec 2026 20:29:19 +0300
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3615793501471357320=="
+
+--===============3615793501471357320==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Merhaba ekip,
+
+Perşembe saat 14:00'teki toplantının gündemini ekte paylaşıyorum.
+Geçen haftanın notlarına buradan ulaşabilirsiniz:
+https://ornek-sirket.com.tr/wiki/toplanti-notlari
+
+Görüşmek üzere,
+Ayşe
+
+--===============3615793501471357320==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Toplanti_Gundemi.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQgZmFrZQ==
+
+--===============3615793501471357320==--

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phishing Analiz Raporu</title>
+<style>
+  :root { --bg:#f6f7f9; --fg:#1f2328; --mut:#5f6368; --line:#e3e5e8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--fg); }
+  main { max-width:960px; margin:0 auto; padding:32px 20px 60px; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  .sub { color:var(--mut); margin:0 0 24px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; margin-bottom:22px; }
+  .head { display:flex; gap:20px; align-items:center; margin-bottom:14px; }
+  .ring { flex:none; width:92px; height:92px; border-radius:50%;
+          background:conic-gradient(var(--c) calc(var(--p)*1%), #e8eaed 0);
+          display:grid; place-items:center; }
+  .ring span { width:72px; height:72px; border-radius:50%; background:#fff; display:grid; place-items:center;
+               font-size:26px; font-weight:700; color:var(--c); }
+  .meta h2 { font-size:18px; margin:0 0 6px; }
+  .meta p { margin:0 0 4px; color:var(--mut); font-size:14px; word-break:break-word; }
+  .meta .verdict { font-weight:700; font-size:15px; margin-top:6px; }
+  table { width:100%; border-collapse:collapse; }
+  td { border-top:1px solid var(--line); padding:9px 8px; vertical-align:top; }
+  td.cat { color:var(--mut); white-space:nowrap; font-size:13px; }
+  td.pts { text-align:right; font-weight:700; white-space:nowrap; }
+  .d { color:var(--mut); font-size:13px; margin-top:2px; font-family:ui-monospace,Consolas,monospace; word-break:break-all; }
+  .sev { display:inline-block; min-width:64px; text-align:center; font-size:11px; font-weight:700;
+         padding:2px 6px; border-radius:6px; }
+  .high { background:#fce8e6; color:#c5221f; } .mid { background:#fef7e0; color:#b06000; }
+  .low { background:#e8f0fe; color:#1967d2; } .info { background:#f1f3f4; color:#5f6368; }
+  .ok { background:#e6f4ea; color:#137333; }
+  .legend { color:var(--mut); font-size:13px; }
+</style></head>
+<body><main>
+<h1>Phishing E-posta Analiz Raporu</h1>
+<p class="sub">3 e-posta incelendi · Skor: 0–19 düşük risk, 20–49 şüpheli, 50+ yüksek risk</p>
+
+<section class="card">
+  <div class="head">
+    <div class="ring" style="--c:#1e8e3e;--p:0"><span>0</span></div>
+    <div class="meta">
+      <h2>Perşembe toplantısı gündemi</h2>
+      <p><b>Gönderen:</b> Ayşe Yılmaz &lt;ayse.yilmaz@ornek-sirket.com.tr&gt;<br><b>Dosya:</b> guvenli_toplanti.eml</p>
+      <p class="verdict" style="color:#1e8e3e">DÜŞÜK RİSK — belirgin phishing işareti yok</p>
+    </div>
+  </div>
+  <table><tr><td><span class='sev info'>BİLGİ</span></td><td class='cat'>Ekler</td><td><b>Ek: Toplanti_Gundemi.pdf</b></td><td class='pts'></td></tr><tr><td><span class='sev ok'>TAMAM</span></td><td class='cat'>Kimlik doğrulama</td><td><b>SPF: pass</b><div class='d'>Gönderen sunucu bu alan adı adına e-posta göndermeye yetkili mi?</div></td><td class='pts'></td></tr><tr><td><span class='sev ok'>TAMAM</span></td><td class='cat'>Kimlik doğrulama</td><td><b>DKIM: pass</b><div class='d'>E-postanın dijital imzası geçerli mi, yolda değiştirilmiş mi?</div></td><td class='pts'></td></tr><tr><td><span class='sev ok'>TAMAM</span></td><td class='cat'>Kimlik doğrulama</td><td><b>DMARC: pass</b><div class='d'>From alanı SPF/DKIM ile hizalı mı? (alan adı sahibinin politikası)</div></td><td class='pts'></td></tr><tr><td><span class='sev ok'>TAMAM</span></td><td class='cat'>Bağlantılar</td><td><b>1 bağlantı incelendi, belirgin sorun yok</b></td><td class='pts'></td></tr></table>
+</section>
+<section class="card">
+  <div class="head">
+    <div class="ring" style="--c:#d93025;--p:100"><span>100</span></div>
+    <div class="meta">
+      <h2>Kartınız bloke edilmiştir</h2>
+      <p><b>Gönderen:</b> Garanti BBVA Bildirim &lt;bildirim@garanti-bbva-guvenlik.top&gt;<br><b>Dosya:</b> phishing_banka.eml</p>
+      <p class="verdict" style="color:#d93025">YÜKSEK RİSK — büyük olasılıkla phishing</p>
+    </div>
+  </div>
+  <table><tr><td><span class='sev high'>YÜKSEK</span></td><td class='cat'>Bağlantılar</td><td><b>Bilinen bir markaya benzeyen alan adı (lookalike) (1)</b><div class='d'>xn--garant-bbva-4zb.com  —  &#x27;garanti&#x27; ≈ garanti.com.tr</div></td><td class='pts'>+25</td></tr><tr><td><span class='sev high'>YÜKSEK</span></td><td class='cat'>Gönderen</td><td><b>Görünen adda marka var ama gönderen alanı o markaya ait değil</b><div class='d'>&quot;Garanti BBVA Bildirim&quot; &lt;bildirim@garanti-bbva-guvenlik.top&gt;  —  beklenen: garantibbva.com.tr, garanti.com.tr</div></td><td class='pts'>+20</td></tr><tr><td><span class='sev high'>YÜKSEK</span></td><td class='cat'>Gönderen</td><td><b>Gönderen alanı: Marka adı, markaya ait olmayan bir alan adında</b><div class='d'>garanti-bbva-guvenlik.top  —  &#x27;garanti&#x27; markasının resmi alanı: garantibbva.com.tr, garanti.com.tr</div></td><td class='pts'>+20</td></tr><tr><td><span class='sev high'>YÜKSEK</span></td><td class='cat'>İçerik</td><td><b>E-posta içinde şifre giriş alanı var</b></td><td class='pts'>+20</td></tr><tr><td><span class='sev mid'>ORTA</span></td><td class='cat'>Bağlantılar</td><td><b>Punycode (uluslararası) alan adı — harf taklidi olabilir (1)</b><div class='d'>xn--garant-bbva-4zb.com  →  garantı-bbva.com</div></td><td class='pts'>+15</td></tr><tr><td><span class='sev mid'>ORTA</span></td><td class='cat'>İçerik</td><td><b>E-posta içinde HTML form var</b><div class='d'>Hedef: https://garantibbva-online.click/login.php<br>Gerçek kurumlar e-posta içinde form ile bilgi istemez.</div></td><td class='pts'>+15</td></tr><tr><td><span class='sev mid'>ORTA</span></td><td class='cat'>Ekler</td><td><b>HTML/SVG ek — sahte giriş sayfası olabilir</b><div class='d'>Kart_Dogrulama_Formu.html</div></td><td class='pts'>+15</td></tr><tr><td><span class='sev mid'>ORTA</span></td><td class='cat'>Kimlik doğrulama</td><td><b>SPF: softfail</b><div class='d'>Gönderen sunucu bu alan adı adına e-posta göndermeye yetkili mi?</div></td><td class='pts'>+10</td></tr><tr><td><span class='sev mid'>ORTA</span></td><td class='cat'>İçerik</td><td><b>Şifre / kimlik bilgisi talebi</b><div class='d'>Bulunan: &quot;sifre&quot;, &quot;dogrulama&quot;, &quot;tc kimlik&quot;, &quot;bilgilerinizi guncelle&quot;</div></td><td class='pts'>+10</td></tr><tr><td><span class='sev low'>DÜŞÜK</span></td><td class='cat'>Gönderen</td><td><b>Gönderen alanı: Kötüye kullanımı yaygın üst düzey alan adı</b><div class='d'>garanti-bbva-guvenlik.top  (.top)</div></td><td class='pts'>+8</td></tr><tr><td><span class='sev low'>DÜŞÜK</span></td><td class='cat'>İçerik</td><td><b>Aciliyet / tehdit ifadeleri</b><div class='d'>Bulunan: &quot;bloke&quot;</div></td><td class='pts'>+8</td></tr><tr><td><span class='sev low'>DÜŞÜK</span></td><td class='cat'>Kimlik doğrulama</td><td><b>DMARC: none</b><div class='d'>From alanı SPF/DKIM ile hizalı mı? (alan adı sahibinin politikası)</div></td><td class='pts'>+5</td></tr><tr><td><span class='sev ok'>TAMAM</span></td><td class='cat'>Kimlik doğrulama</td><td><b>DKIM: pass</b><div class='d'>E-postanın dijital imzası geçerli mi, yolda değiştirilmiş mi?</div></td><td class='pts'></td></tr></table>
+</section>
+<section class="card">
+  <div class="head">
+    <div class="ring" style="--c:#d93025;--p:100"><span>100</span></div>
+    <div class="meta">
+      <h2>Hesabınız askıya alınacak - Acil işlem gerekli</h2>
+      <p><b>Gönderen:</b> PayPal Güvenlik Ekibi &lt;service@paypa1-security.com&gt;<br><b>Dosya:</b> phishing_paypal.eml</p>
+      <p class="verdict" style="color:#d93025">YÜKSEK RİSK — büyük olasılıkla phishing</p>
+    </div>
+  </div>
+  <table><tr><td><span class='sev high'>YÜKSEK</span></td><td class='cat'>Kimlik doğrulama</td><td><b>DMARC: fail</b><div class='d'>From alanı SPF/DKIM ile hizalı mı? (alan adı sahibinin politikası)</div></td><td class='pts'>+25</td></tr><tr><td><span class='sev high'>YÜKSEK</span></td><td class='cat'>Gönderen</td><td><b>Gönderen alanı: Bilinen bir markaya benzeyen alan adı (lookalike)</b><div class='d'>paypa1-security.com  —  &#x27;paypa1&#x27; ≈ paypal.com</div></td><td class='pts'>+25</td></tr><tr><td><span class='sev high'>YÜKSEK</span></td><td class='cat'>Bağlantılar</td><td><b>Bağlantı metni ile gerçek hedef farklı (1)</b><div class='d'>görünen: https://www.paypal.com/tr/signin  →  gerçek: http://paypal.com.tr-giris.verify-account.xyz/signin?id=8812</div></td><td class='pts'>+25</td></tr><tr><td><span class='sev high'>YÜKSEK</span></td><td class='cat'>Ekler</td><td><b>Çift uzantılı tehlikeli ek</b><div class='d'>Hesap_Ozeti.pdf.exe  (.pdf gibi görünen .exe)</div></td><td class='pts'>+25</td></tr><tr><td><span class='sev high'>YÜKSEK</span></td><td class='cat'>Kimlik doğrulama</td><td><b>SPF: fail</b><div class='d'>Gönderen sunucu bu alan adı adına e-posta göndermeye yetkili mi?</div></td><td class='pts'>+20</td></tr><tr><td><span class='sev high'>YÜKSEK</span></td><td class='cat'>Gönderen</td><td><b>Görünen adda marka var ama gönderen alanı o markaya ait değil</b><div class='d'>&quot;PayPal Güvenlik Ekibi&quot; &lt;service@paypa1-security.com&gt;  —  beklenen: paypal.com, paypal.me</div></td><td class='pts'>+20</td></tr><tr><td><span class='sev high'>YÜKSEK</span></td><td class='cat'>Bağlantılar</td><td><b>Marka adı, markaya ait olmayan bir alan adında (1)</b><div class='d'>paypal.com.tr-giris.verify-account.xyz  —  &#x27;paypal&#x27; markasının resmi alanı: paypal.com, paypal.me</div></td><td class='pts'>+20</td></tr><tr><td><span class='sev mid'>ORTA</span></td><td class='cat'>Gönderen</td><td><b>Yanıtlar başka bir adrese gidiyor (Reply-To)</b><div class='d'>From: service@paypa1-security.com  →  Reply-To: paypal.destek.merkezi@gmail.com  (ücretsiz e-posta servisi!)</div></td><td class='pts'>+15</td></tr><tr><td><span class='sev mid'>ORTA</span></td><td class='cat'>Bağlantılar</td><td><b>Alan adı yerine çıplak IP adresi (1)</b><div class='d'>http://45.133.1.20/paypal/destek.php</div></td><td class='pts'>+15</td></tr><tr><td><span class='sev mid'>ORTA</span></td><td class='cat'>İçerik</td><td><b>Şifre / kimlik bilgisi talebi</b><div class='d'>Bulunan: &quot;dogrulay&quot;, &quot;kimlik bilgi&quot;, &quot;giris yap&quot;</div></td><td class='pts'>+10</td></tr><tr><td><span class='sev low'>DÜŞÜK</span></td><td class='cat'>Bağlantılar</td><td><b>Kötüye kullanımı yaygın üst düzey alan adı (1)</b><div class='d'>paypal.com.tr-giris.verify-account.xyz  (.xyz)</div></td><td class='pts'>+8</td></tr><tr><td><span class='sev low'>DÜŞÜK</span></td><td class='cat'>Bağlantılar</td><td><b>URL kısaltıcı (gerçek hedef gizleniyor) (1)</b><div class='d'>https://bit.ly/3xYz9Ab</div></td><td class='pts'>+8</td></tr><tr><td><span class='sev low'>DÜŞÜK</span></td><td class='cat'>İçerik</td><td><b>Aciliyet / tehdit ifadeleri</b><div class='d'>Bulunan: &quot;acil&quot;, &quot;24 saat&quot;, &quot;askiya al&quot;</div></td><td class='pts'>+8</td></tr><tr><td><span class='sev low'>DÜŞÜK</span></td><td class='cat'>Kimlik doğrulama</td><td><b>DKIM: none</b><div class='d'>E-postanın dijital imzası geçerli mi, yolda değiştirilmiş mi?</div></td><td class='pts'>+5</td></tr><tr><td><span class='sev low'>DÜŞÜK</span></td><td class='cat'>Bağlantılar</td><td><b>Aşırı uzun / çok katmanlı alan adı (1)</b><div class='d'>paypal.com.tr-giris.verify-account.xyz</div></td><td class='pts'>+5</td></tr><tr><td><span class='sev low'>DÜŞÜK</span></td><td class='cat'>Gönderen</td><td><b>Return-Path farklı bir alan adına ait</b><div class='d'>bounce@mailer-xyz.top  (toplu e-posta servislerinde normal olabilir)</div></td><td class='pts'>+3</td></tr><tr><td><span class='sev low'>DÜŞÜK</span></td><td class='cat'>Bağlantılar</td><td><b>Şifrelenmemiş (http) bağlantı (2)</b><div class='d'>http://paypal.com.tr-giris.verify-account.xyz/signin?id=8812<br>http://45.133.1.20/paypal/destek.php</div></td><td class='pts'>+3</td></tr></table>
+</section>
+<p class="legend">Bu rapor sezgisel (heuristic) kurallarla üretilmiştir; kesin hüküm değil, karar desteğidir.</p>
+</main></body></html>

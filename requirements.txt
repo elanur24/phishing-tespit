@@ -1,0 +1,3 @@
+# Araç yalnızca Python standart kütüphanesiyle çalışır.
+# Aşağıdaki paket yalnızca --dns seçeneği için gereklidir:
+dnspython>=2.0

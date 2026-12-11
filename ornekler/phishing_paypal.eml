@@ -1,0 +1,60 @@
+Return-Path: <bounce@mailer-xyz.top>
+Received: from mailer-xyz.top (unknown [45.133.1.20]) by mx.ornek.com.tr with
+ ESMTP id 4F2A; Fri, 11 Dec 2026 20:29:19 +0300
+Authentication-Results: mx.ornek.com.tr; spf=fail (sender IP is 45.133.1.20)
+ smtp.mailfrom=mailer-xyz.top; dkim=none (message not signed); dmarc=fail
+ action=quarantine header.from=paypa1-security.com
+From: PayPal =?utf-8?q?G=C3=BCvenlik?= Ekibi <service@paypa1-security.com>
+Reply-To: paypal.destek.merkezi@gmail.com
+To: kullanici@ornek.com.tr
+Subject: =?utf-8?b?SGVzYWLEsW7EsXogYXNrxLF5YSBhbMSxbmFjYWsgLSBBY2lsIGnFn2xl?=
+ =?utf-8?q?m?= gerekli
+Date: Fri, 11 Dec 2026 20:29:19 +0300
+Message-ID: <8812.a1@paypa1-security.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2483076626468085441=="
+
+--===============2483076626468085441==
+Content-Type: multipart/alternative;
+ boundary="===============6730370258615673445=="
+
+--===============6730370258615673445==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Say=C4=B1n m=C3=BC=C5=9Fterimiz,
+Hesab=C4=B1n=C4=B1zda ola=C4=9Fand=C4=B1=C5=9F=C4=B1 bir etkinlik tespit etti=
+k. Hesab=C4=B1n=C4=B1z 24 saat i=C3=A7inde ask=C4=B1ya al=C4=B1nacakt=C4=B1r.
+L=C3=BCtfen hemen giri=C5=9F yaparak kimlik bilgilerinizi do=C4=9Frulay=C4=B1=
+n: http://paypal.com.tr-giris.verify-account.xyz/signin?id=3D8812
+
+--===============6730370258615673445==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body>
+<p>Say=C4=B1n m=C3=BC=C5=9Fterimiz,</p>
+<p>Hesab=C4=B1n=C4=B1zda ola=C4=9Fand=C4=B1=C5=9F=C4=B1 bir etkinlik tespit e=
+ttik. Hesab=C4=B1n=C4=B1z <b>24 saat i=C3=A7inde ask=C4=B1ya al=C4=B1nacakt=
+=C4=B1r</b>.</p>
+<p>L=C3=BCtfen hemen giri=C5=9F yaparak kimlik bilgilerinizi do=C4=9Frulay=C4=
+=B1n:</p>
+<p><a href=3D"http://paypal.com.tr-giris.verify-account.xyz/signin?id=3D8812"=
+>https://www.paypal.com/tr/signin</a></p>
+<p>Sorun ya=C5=9Farsan=C4=B1z <a href=3D"http://45.133.1.20/paypal/destek.php=
+">destek ekibimize</a> ula=C5=9F=C4=B1n
+veya <a href=3D"https://bit.ly/3xYz9Ab">buraya t=C4=B1klay=C4=B1n</a>.</p>
+<p>PayPal G=C3=BCvenlik Ekibi</p></body></html>
+
+--===============6730370258615673445==--
+
+--===============2483076626468085441==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Hesap_Ozeti.pdf.exe"
+MIME-Version: 1.0
+
+TVqQAGZha2U=
+
+--===============2483076626468085441==--

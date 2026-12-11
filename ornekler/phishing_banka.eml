@@ -1,0 +1,58 @@
+Return-Path: <bildirim@garanti-bbva-guvenlik.top>
+Received: from smtp.garanti-bbva-guvenlik.top ([91.92.240.11]) by
+ mx.ornek.com.tr; Fri, 11 Dec 2026 20:29:19 +0300
+Authentication-Results: mx.ornek.com.tr; spf=softfail
+ smtp.mailfrom=garanti-bbva-guvenlik.top; dkim=pass
+ header.d=garanti-bbva-guvenlik.top; dmarc=none
+ header.from=garanti-bbva-guvenlik.top
+DKIM-Signature: v=1; a=rsa-sha256; d=garanti-bbva-guvenlik.top; s=k1;
+ h=from:to:subject; bh=abc=; b=xyz=
+From: Garanti BBVA Bildirim <bildirim@garanti-bbva-guvenlik.top>
+To: musteri@ornek.com.tr
+Subject: =?utf-8?q?Kart=C4=B1n=C4=B1z_bloke_edilmi=C5=9Ftir?=
+Date: Fri, 11 Dec 2026 20:29:19 +0300
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0284701380685082149=="
+
+--===============0284701380685082149==
+Content-Type: multipart/alternative;
+ boundary="===============3962684451609994619=="
+
+--===============3962684451609994619==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kart=C4=B1n=C4=B1z g=C3=BCvenlik nedeniyle bloke edilmi=C5=9Ftir. Bilgilerini=
+zi g=C3=BCncellemek i=C3=A7in ekteki formu doldurun.
+
+--===============3962684451609994619==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body>
+<p>De=C4=9Ferli M=C3=BC=C5=9Fterimiz,</p>
+<p>Kart=C4=B1n=C4=B1z =C5=9F=C3=BCpheli i=C5=9Flem nedeniyle <b>bloke edilmi=
+=C5=9Ftir</b>. Kart=C4=B1n=C4=B1z=C4=B1 tekrar kullanmak i=C3=A7in
+TC kimlik numaran=C4=B1z ve =C5=9Fifreniz ile do=C4=9Frulama yapman=C4=B1z ge=
+rekmektedir.</p>
+<form action=3D"https://garantibbva-online.click/login.php" method=3D"post">
+  TC Kimlik: <input type=3D"text" name=3D"tc"><br>
+  =C5=9Eifre: <input type=3D"password" name=3D"sifre"><br>
+  <input type=3D"submit" value=3D"Do=C4=9Frula">
+</form>
+<p>Alternatif olarak <a href=3D"https://xn--garant-bbva-4zb.com/giris">intern=
+et =C5=9Fubemizden</a> i=C5=9Flem yapabilirsiniz.</p>
+</body></html>
+
+--===============3962684451609994619==--
+
+--===============0284701380685082149==
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Kart_Dogrulama_Formu.html"
+MIME-Version: 1.0
+
+PGh0bWw+PGZvcm0+Li4uPC9mb3JtPjwvaHRtbD4=
+
+--===============0284701380685082149==--
